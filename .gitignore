@@ -1,0 +1,7 @@
+venv/
+videos/
+*.pt
+__pycache__/
+*.mkv
+*.mp4
+*.webm
